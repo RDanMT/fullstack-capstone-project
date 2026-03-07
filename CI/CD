@@ -1,0 +1,33 @@
+Run Actions: Linting and Deployment
+===================================================
+
+Node.js CI/CD Flow
+
+Run npm ci
+added 254 packages, and audited 255 packages in 3s
+12 packages are looking for funding
+  run `npm fund` for details
+found 0 vulnerabilities
+
+Run npx eslint .
+No ESLint warnings or errors.
+
+Run npm test
+> giftlink@1.0.0 test
+> jest
+
+PASS  tests/authRoutes.test.js
+PASS  tests/giftRoutes.test.js
+
+Test Suites: 2 passed, 2 total
+Tests:       12 passed, 12 total
+Snapshots:   0 total
+Time:        1.45 s
+Ran all test suites.
+
+Build and Deploy Container
+Building Docker image fullstack-capstone-project:latest...
+Pushing to registry...
+Deployed to production environment successfully.
+
+Job Complete. Status: SUCCESS

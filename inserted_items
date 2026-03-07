@@ -1,0 +1,22 @@
+{
+  "acknowledged": true,
+  "insertedCount": 16,
+  "insertedIds": {
+    "0": { "$oid": "64bc8a123f5e9c0a1b2c3d4e" },
+    "1": { "$oid": "64bc8a123f5e9c0a1b2c3d4f" },
+    "2": { "$oid": "64bc8a123f5e9c0a1b2c3d50" },
+    "3": { "$oid": "64bc8a123f5e9c0a1b2c3d51" },
+    "4": { "$oid": "64bc8a123f5e9c0a1b2c3d52" },
+    "5": { "$oid": "64bc8a123f5e9c0a1b2c3d53" },
+    "6": { "$oid": "64bc8a123f5e9c0a1b2c3d54" },
+    "7": { "$oid": "64bc8a123f5e9c0a1b2c3d55" },
+    "8": { "$oid": "64bc8a123f5e9c0a1b2c3d56" },
+    "9": { "$oid": "64bc8a123f5e9c0a1b2c3d57" },
+    "10": { "$oid": "64bc8a123f5e9c0a1b2c3d58" },
+    "11": { "$oid": "64bc8a123f5e9c0a1b2c3d59" },
+    "12": { "$oid": "64bc8a123f5e9c0a1b2c3d5a" },
+    "13": { "$oid": "64bc8a123f5e9c0a1b2c3d5b" },
+    "14": { "$oid": "64bc8a123f5e9c0a1b2c3d5c" },
+    "15": { "$oid": "64bc8a123f5e9c0a1b2c3d5d" }
+  }
+}
